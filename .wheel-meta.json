@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1081,
+  "structure": "umbrella",
+  "slug": "toowoombaseo-118",
+  "project": "seo-services-toowoomba-myths-4d0a3ec0693f85307170e6ce83c70770dd",
+  "parent_t1_ref": "toowoombaseo-160",
+  "node_role": "feeder",
+  "money_target": "toowoombaseo.com.au",
+  "primary_kw": "seo services toowoomba myths",
+  "intended_url": "https://sites-e470-2.web.app/seo-services-toowoomba-myths-4d0a3ec0693f85307170e6ce83c70770dd/",
+  "tier": "T2",
+  "writeback_nonce": "0216380b6c87f19f",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/seo-services-toowoomba-glossary-59eea0b7eae1eefdd0d1cba1eb91f4a/",
+      "anchor": "a guide to seo services toowoomba glossary",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
